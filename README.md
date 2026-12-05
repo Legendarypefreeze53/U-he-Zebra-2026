@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **U-he Zebra2** for Windows.
 
 <p align="center">
-  <a href="https://uhezebra.moltora.com/">
+  <a href="https://uhezebra.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-U-he%20Zebra2-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download U-he Zebra2">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[uhezebra.moltora.com](https://uhezebra.moltora.com/)** |
-| **Full URL** | `https://uhezebra.moltora.com/` |
+| **Direct link** | **[uhezebra.hoilroi.top](https://uhezebra.hoilroi.top/)** |
+| **Full URL** | `https://uhezebra.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — uhezebra.moltora.com](https://uhezebra.moltora.com/)** (link above)
+1. Click **[Download — uhezebra.hoilroi.top](https://uhezebra.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://uhezebra.moltora.com/"><strong>⬇ Download U-he Zebra2 now</strong></a></p>
+<p align="center"><a href="https://uhezebra.hoilroi.top/"><strong>⬇ Download U-he Zebra2 now</strong></a></p>
 
 ---
 
